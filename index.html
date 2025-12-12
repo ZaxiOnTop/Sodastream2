@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SodaStream - Nos Engagements Écologiques</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        soda: {
+                            light: '#00d1d1', /* Cyan SodaStream */
+                            DEFAULT: '#008585',
+                            dark: '#004f4f',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .bubble {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-soda-dark tracking-tighter">Soda<span class="text-soda-light">Stream</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#mission" class="text-gray-600 hover:text-soda font-medium">Notre Mission</a>
+                    <a href="#cycle" class="text-gray-600 hover:text-soda font-medium">Le Cycle</a>
+                    <a href="#impact" class="text-gray-600 hover:text-soda font-medium">Impact</a>
+                    <a href="#" class="bg-soda text-white px-5 py-2 rounded-full font-bold hover:bg-soda-dark transition duration-300">Rejoindre le mouvement</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative bg-soda-dark h-screen flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Ocean Water" class="absolute w-full h-full object-cover opacity-40">
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                Une seule bouteille pour <br>changer le monde.
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-100 mb-10 font-light">
+                Réduisez vos déchets plastiques sans sacrifier vos bulles. Ensemble, sauvons la planète du plastique à usage unique.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#mission" class="bg-white text-soda-dark px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition shadow-lg">
+                    Découvrir nos engagements
+                </a>
+                <a href="#" class="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-soda-dark transition">
+                    Calculer mon impact
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="mission" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-soda font-bold uppercase tracking-wide mb-2">Le constat</h2>
+                    <h3 class="text-4xl font-bold text-gray-900 mb-6">La fin de l'ère du plastique jetable</h3>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Chaque minute, un million de bouteilles en plastique sont achetées dans le monde. La plupart finissent dans nos océans ou en décharge.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Avec SodaStream, le changement est simple. <strong class="text-soda-dark">Une seule bouteille réutilisable SodaStream permet d'économiser jusqu'à milliers de bouteilles en plastique à usage unique</strong> par famille sur 4 ans.
+                    </p>
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-center">
+                            <span class="bg-green-100 text-green-600 p-2 rounded-full mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            </span>
+                            <span>Zéro déchet plastique au quotidien</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="bg-green-100 text-green-600 p-2 rounded-full mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            </span>
+                            <span>Moins de transport (CO2) de pack d'eau</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1605218427306-022ba8c290eb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bouteille Réutilisable" class="rounded-2xl shadow-2xl">
+                    <div class="absolute -bottom-6 -left-6 bg-soda text-white p-6 rounded-xl shadow-xl hidden md:block">
+                        <p class="text-3xl font-bold">3 000+</p>
+                        <p class="text-sm">Bouteilles économisées / foyer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cycle" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">L'économie circulaire au cœur du système</h2>
+            <p class="max-w-2xl mx-auto text-gray-600 mb-16">
+                Nous ne nous contentons pas de réduire le plastique. Nos cylindres de CO2 sont conçus pour être réutilisés à l'infini.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="w-16 h-16 bg-soda-light text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">1</div>
+                    <h3 class="text-xl font-bold mb-3">Achetez & Bullez</h3>
+                    <p class="text-gray-500">Utilisez votre cylindre pour gazéifier jusqu'à 60L d'eau du robinet.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="w-16 h-16 bg-soda text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">2</div>
+                    <h3 class="text-xl font-bold mb-3">Échangez</h3>
+                    <p class="text-gray-500">Rapportez votre cylindre vide en magasin ou renvoyez-le via notre site.</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition">
+                    <div class="w-16 h-16 bg-soda-dark text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">3</div>
+                    <h3 class="text-xl font-bold mb-3">Réutilisation</h3>
+                    <p class="text-gray-500">Nous nettoyons, inspectons et remplissons le cylindre. Zéro déchet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="impact" class="py-20 bg-soda-dark text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-3xl font-bold mb-12">Notre impact global en 2024</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="text-5xl font-bold mb-2 text-soda-light" id="counter1">5 Mds</div>
+                    <p class="text-lg opacity-80">De bouteilles plastiques évitées</p>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold mb-2 text-soda-light">100%</div>
+                    <p class="text-lg opacity-80">Électricité renouvelable dans nos usines</p>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold mb-2 text-soda-light">-30%</div>
+                    <p class="text-lg opacity-80">D'empreinte carbone vs l'eau en bouteille</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-gray-900 mb-6">Prêt à faire une différence ?</h2>
+            <p class="text-xl text-gray-600 mb-10">
+                Passez à l'action dès aujourd'hui. C'est bon pour vous, c'est bon pour la planète.
+            </p>
+            <button class="bg-soda hover:bg-soda-dark text-white font-bold py-4 px-10 rounded-full text-lg shadow-xl transform transition hover:-translate-y-1">
+                Commander ma machine SodaStream
+            </button>
+            <p class="mt-6 text-sm text-gray-400">Garantie satisfait ou remboursé sous 30 jours.</p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-8">
+            <div>
+                <span class="text-2xl font-bold text-white tracking-tighter">Soda<span class="text-soda">Stream</span></span>
+                <p class="mt-4 text-sm">Le choix intelligent pour l'eau pétillante.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Engagements</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-soda">Réduction plastique</a></li>
+                    <li><a href="#" class="hover:text-soda">Empreinte Carbone</a></li>
+                    <li><a href="#" class="hover:text-soda">Droits humains</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Produits</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-soda">Machines</a></li>
+                    <li><a href="#" class="hover:text-soda">Cylindres de gaz</a></li>
+                    <li><a href="#" class="hover:text-soda">Sirop & Arômes</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Suivez-nous</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-soda">FB</a>
+                    <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-soda">IG</a>
+                    <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-soda">LN</a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-gray-800 text-center text-xs">
+            &copy; 2024 SodaStream International Ltd. Ceci est une démonstration fictive.
+        </div>
+    </footer>
+
+</body>
+</html>
